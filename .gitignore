@@ -1,0 +1,18 @@
+# Runtime artefacts — generated, cached, or user-specific.
+hf_cache/
+chunks/
+logs/
+output.wav
+smoke.wav
+input.txt
+# Full synthesis log contains ~2 MB of tqdm progress-bar noise; too large to
+# commit. logs_build.txt and logs_smoke.txt (kept) are the useful evidence.
+logs_synth.txt
+
+# Python / editor cruft.
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.idea/
+.vscode/
